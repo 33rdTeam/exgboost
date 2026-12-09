@@ -5,6 +5,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 0.12.8
+
+### Added
+
+- Nothing.
+
+### Updated
+
+- `nx` requirement from `~> 0.9` to `~> 1.0`, so applications can upgrade to Nx 1.x. EXGBoost calls none of the APIs Nx 1.0 removed.
+
+### Removed
+
+- Nothing.
+
 ## 0.12.7
 
 ### Added
